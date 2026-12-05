@@ -1,5 +1,9 @@
 # Tiny Checkers Engine
 
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/eenaiittt/makefun-tiny-checkers-20261201/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/eenaiittt/makefun-tiny-checkers-20261201/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 A strong English draughts (8x8 checkers) engine in one Python file of at most
 4,096 bytes, written for make.fun's `tiny-checkers-01-run-20261201` bounty.
 
@@ -42,3 +46,7 @@ over 96 games (trial-0: 1214 and 1247, trial-2: 1246, trial-3: 1228), with
 zero illegal moves and no move over one second. The house baseline is a
 depth-7 checkers-lite port, estimated near 1100-1150 Elo, so the engine
 clears the must-beat-the-baseline bar; a top-10 finish depends on the field.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=2xgw4n16&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
